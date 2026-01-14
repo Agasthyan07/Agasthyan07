@@ -19,28 +19,6 @@
 
 ### Programming Languages
 - Java
-- Python (Basics)
-
-### Web Technologies
-- HTML
-- CSS
-
-### AI / ML
-- Machine Learning (Basics)
-- Artificial Intelligence (Basics)
-- Transformer Models
-- Explainable AI (LIME)
-
-### Databases
-- SQL
-
-### Tools & Technologies
-- Git
-- LaTeX
-- Eclipse
-- VS Code
-
----
 
 ## 📂 Projects
 
